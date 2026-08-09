@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crop Planner | AgriMitra</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/crop.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <a href="/dashboard" class="back">
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+
+    <h2 data-lang="crop">Crop Planner</h2>
+
+</header>
+
+<div class="container">
+
+    <div class="form-card">
+
+        <h2 data-lang="find_crop">Find the Best Crop</h2>
+
+        <div class="input-group">
+
+            <label data-lang="state">State</label>
+
+            <select id="state">
+
+                <option>Karnataka</option>
+                <option>Andhra Pradesh</option>
+                <option>Telangana</option>
+                <option>Tamil Nadu</option>
+                <option>Kerala</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label data-lang="district">District</label>
+
+            <input
+                type="text"
+                id="district"
+                data-lang-placeholder="district_placeholder"
+                placeholder="Enter District">
+
+        </div>
+
+        <div class="input-group">
+
+            <label data-lang="soil_type">Soil Type</label>
+
+            <select id="soil">
+
+                <option>Black Soil</option>
+                <option>Red Soil</option>
+                <option>Clay Soil</option>
+                <option>Sandy Soil</option>
+                <option>Loamy Soil</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label data-lang="season">Season</label>
+
+            <select id="season">
+
+                <option>Kharif</option>
+                <option>Rabi</option>
+                <option>Zaid</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label data-lang="farm_area">Farm Area (Acres)</label>
+
+            <input
+                type="number"
+                id="area"
+                data-lang-placeholder="area_placeholder"
+                placeholder="Example : 2">
+
+        </div>
+
+        <button onclick="recommendCrop()" data-lang="get_recommendation">
+            Get Recommendation
+        </button>
+
+    </div>
+
+    <div class="result-card" id="result">
+
+        <h2 data-lang="recommendation_title">🌾 Recommendation</h2>
+
+        <h3 id="cropName">-</h3>
+
+        <p>
+            <strong data-lang="expected_yield">Expected Yield:</strong>
+            <span id="yield">-</span>
+        </p>
+
+        <p>
+            <strong data-lang="water_requirement">Water Requirement:</strong>
+            <span id="water">-</span>
+        </p>
+
+        <p>
+            <strong data-lang="recommended_fertilizer">Recommended Fertilizer:</strong>
+            <span id="fertilizer">-</span>
+        </p>
+
+        <p>
+            <strong data-lang="expected_profit">Expected Profit:</strong>
+            <span id="profit">-</span>
+        </p>
+
+    </div>
+
+</div>
+
+<!-- Load translations first -->
+<script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+
+<!-- Then page logic -->
+<script src="{{ url_for('static', filename='js/crop.js') }}"></script>
+
+</body>
+
+</html>

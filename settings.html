@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | AgriMitra</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/settings.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <a href="/dashboard" class="back">
+            <i class="fa-solid fa-arrow-left"></i>
+        </a>
+
+        <h2 data-lang="title">
+            Settings
+        </h2>
+
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h3 data-lang="select_languages">
+                🌍 Select Language
+            </h3>
+
+            <label for="languages" data-lang="language">
+                Language
+            </label>
+
+            <select id="languages">
+
+                <option value="en">English</option>
+                <option value="hi">हिन्दी</option>
+                <option value="kn">ಕನ್ನಡ</option>
+                <option value="te">తెలుగు</option>
+                <option value="ta">தமிழ்</option>
+
+            </select>
+
+            <button type="button" onclick="saveLanguages()" data-lang="save">
+                Save
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Language Loader -->
+    <script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+
+    <!-- Settings -->
+    <script src="{{ url_for('static', filename='js/settings.js') }}"></script>
+
+</body>
+
+</html>

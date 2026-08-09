@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Market Prices | AgriMitra</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/market.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <a href="/dashboard" class="back">
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+
+    <h2 data-lang="market_prices">
+        Today's Market Prices
+    </h2>
+
+</header>
+
+<div class="container">
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchCrop"
+            data-lang-placeholder="search_crop"
+            placeholder="Search Crop...">
+
+        <button onclick="searchCrop()">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+    </div>
+
+    <div class="market-list" id="marketList">
+
+        <div class="market-card">
+
+            <h3>🌾 Paddy</h3>
+
+            <p>
+                <span data-lang="price">Price</span> :
+                ₹2,350 / <span data-lang="quintal">Quintal</span>
+            </p>
+
+        </div>
+
+        <div class="market-card">
+
+            <h3>🌽 Maize</h3>
+
+            <p>
+                <span data-lang="price">Price</span> :
+                ₹2,100 / <span data-lang="quintal">Quintal</span>
+            </p>
+
+        </div>
+
+        <div class="market-card">
+
+            <h3>🥔 Potato</h3>
+
+            <p>
+                <span data-lang="price">Price</span> :
+                ₹1,850 / <span data-lang="quintal">Quintal</span>
+            </p>
+
+        </div>
+
+        <div class="market-card">
+
+            <h3>🍅 Tomato</h3>
+
+            <p>
+                <span data-lang="price">Price</span> :
+                ₹2,900 / <span data-lang="quintal">Quintal</span>
+            </p>
+
+        </div>
+
+        <div class="market-card">
+
+            <h3>🧅 Onion</h3>
+
+            <p>
+                <span data-lang="price">Price</span> :
+                ₹2,200 / <span data-lang="quintal">Quintal</span>
+            </p>
+
+        </div>
+
+        <div class="market-card">
+
+            <h3>🥜 Groundnut</h3>
+
+            <p>
+                <span data-lang="price">Price</span> :
+                ₹6,400 / <span data-lang="quintal">Quintal</span>
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Language Script -->
+<script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+
+<!-- Market Script -->
+<script src="{{ url_for('static', filename='js/market.js') }}"></script>
+
+</body>
+
+</html>

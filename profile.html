@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | AgriMitra</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/profile.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <a href="/dashboard" class="back-btn">
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+
+    <h2>My Profile</h2>
+
+</header>
+
+<div class="profile-container">
+
+    <div class="profile-card">
+
+        <img src="{{ url_for('static', filename='images/farmer.png') }}" class="profile-img">
+
+        <h2 id="fullname">{{ user["fullname"] }}</h2>
+
+        <p class="subtitle">Smart Farmer • AgriMitra</p>
+
+    </div>
+
+    <div class="info-card">
+
+        <div class="info-row">
+            <i class="fa-solid fa-phone"></i>
+            <span id="mobile">+91 {{ user["mobile"] }}</span>
+        </div>
+
+        <div class="info-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span id="state">{{ user["state"] }}</span>
+        </div>
+
+        <div class="info-row">
+            <i class="fa-solid fa-language"></i>
+            <span id="language">{{ user["language"] }}</span>
+        </div>
+
+        <div class="info-row">
+            <i class="fa-solid fa-city"></i>
+            <span id="district">Not Added</span>
+        </div>
+
+        <div class="info-row">
+            <i class="fa-solid fa-house"></i>
+            <span id="village">Not Added</span>
+        </div>
+
+        <div class="info-row">
+            <i class="fa-solid fa-seedling"></i>
+            <span id="farm">Not Added</span>
+        </div>
+
+        <div class="buttons">
+
+            <button class="edit-btn" onclick="editProfile()">
+                <i class="fa-solid fa-user-pen"></i>
+                Edit Profile
+            </button>
+
+            <button class="logout-btn" onclick="logoutUser()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+<script src="{{ url_for('static', filename='js/profile.js') }}"></script>
+
+</body>
+</html>

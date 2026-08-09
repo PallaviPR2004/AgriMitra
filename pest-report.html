@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pest Detection | AgriMitra</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/pest.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <a href="/dashboard" class="back">
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+
+    <h2 data-lang="pest_detection">
+        Pest Detection
+    </h2>
+
+</header>
+
+<div class="container">
+
+    <div class="upload-card">
+
+        <h2 data-lang="upload_crop_image">
+            Upload Crop Image
+        </h2>
+
+        <label for="imageUpload" class="upload-btn">
+
+            <i class="fa-solid fa-camera"></i>
+
+            <span data-lang="choose_image">
+                Choose Image
+            </span>
+
+        </label>
+
+        <input
+            type="file"
+            id="imageUpload"
+            accept="image/*"
+            hidden>
+
+        <div class="preview">
+
+            <img id="previewImage"
+                src=""
+                alt="Preview">
+
+        </div>
+
+        <button onclick="detectPest()" data-lang="detect_disease">
+            Detect Disease
+        </button>
+
+    </div>
+
+    <div class="result-card">
+
+        <h2 data-lang="detection_result">
+            Detection Result
+        </h2>
+
+        <h3 id="diseaseName" data-lang="no_detection">
+            No Detection Yet
+        </h3>
+
+        <p>
+
+            <strong data-lang="confidence">
+                Confidence:
+            </strong>
+
+            <span id="confidence">
+                --
+            </span>
+
+        </p>
+
+        <p>
+
+            <strong data-lang="treatment">
+                Treatment:
+            </strong>
+
+            <span id="treatment">
+                --
+            </span>
+
+        </p>
+
+        <p>
+
+            <strong data-lang="prevention">
+                Prevention:
+            </strong>
+
+            <span id="prevention">
+                --
+            </span>
+
+        </p>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+<script src="{{ url_for('static', filename='js/pest.js') }}"></script>
+
+</body>
+
+</html>

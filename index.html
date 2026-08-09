@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgriMitra | Smart Agriculture Platform</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- ================= 3D ANIMATION STYLES ================= -->
+    <style>
+
+        /* Hero must allow 3D background */
+        .hero {
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* 3D Canvas */
+        #farm3D {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Existing overlay stays above animation */
+        .hero .overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        /* Existing hero content stays above animation */
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Slight floating effect for farmer image */
+        .hero-content .right img {
+            animation: farmerFloat 5s ease-in-out infinite;
+            transform-style: preserve-3d;
+        }
+
+        @keyframes farmerFloat {
+
+            0% {
+                transform: translateY(0px) rotateY(0deg);
+            }
+
+            50% {
+                transform: translateY(-10px) rotateY(2deg);
+            }
+
+            100% {
+                transform: translateY(0px) rotateY(0deg);
+            }
+
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+
+            #farm3D {
+                opacity: 0.55;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+
+        <img
+            src="{{ url_for('static', filename='images/logo.png') }}"
+            alt="Logo">
+
+        <h2 data-lang="app_name">
+            AgriMitra
+        </h2>
+
+    </div>
+
+
+    <div class="language-box">
+
+        <i class="fa-solid fa-language"></i>
+
+        <select id="languages">
+
+            <option value="en">🇬🇧 English</option>
+
+            <option value="hi">🇮🇳 हिन्दी</option>
+
+            <option value="kn">🇮🇳 ಕನ್ನಡ</option>
+
+            <option value="te">🇮🇳 తెలుగు</option>
+
+            <option value="ta">🇮🇳 தமிழ்</option>
+
+        </select>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+
+    <!-- ================= 3D FARM BACKGROUND ================= -->
+
+    <canvas id="farm3D"></canvas>
+
+
+    <!-- Existing Overlay -->
+
+    <div class="overlay"></div>
+
+
+    <!-- Existing Hero Content -->
+
+    <div class="hero-content">
+
+
+        <!-- LEFT -->
+
+        <div class="left">
+
+            <h1 data-lang="hero_title">
+
+                Smart Farming
+                <br>
+                Starts Here
+
+            </h1>
+
+
+            <p data-lang="hero_text">
+
+                Empowering farmers with weather updates,
+                crop planning,
+                pest detection,
+                fertilizer guidance and market prices
+                in their own languages.
+
+            </p>
+
+
+            <div class="buttons">
+
+                <a
+                    href="/login"
+                    class="btn"
+                    data-lang="get_started">
+
+                    Get Started
+
+                </a>
+
+
+                <a
+                    href="#features"
+                    class="btn-outline"
+                    data-lang="learn_more">
+
+                    Learn More
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- RIGHT -->
+
+        <div class="right">
+
+            <img
+                src="{{ url_for('static', filename='images/home-bg.png') }}"
+                alt="Farmer">
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FEATURES ================= -->
+
+<section id="features" class="features">
+
+
+    <h2 data-lang="services">
+
+        Our Services
+
+    </h2>
+
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <i class="fa-solid fa-cloud-sun"></i>
+
+            <h3 data-lang="weather">
+
+                Weather
+
+            </h3>
+
+            <p data-lang="weather_desc">
+
+                Live weather forecast for better farming decisions.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <i class="fa-solid fa-seedling"></i>
+
+            <h3 data-lang="crop">
+
+                Crop Planning
+
+            </h3>
+
+            <p data-lang="crop_desc">
+
+                Choose the right crop based on season and soil.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <i class="fa-solid fa-flask"></i>
+
+            <h3 data-lang="fertilizer">
+
+                Fertilizer
+
+            </h3>
+
+            <p data-lang="fertilizer_desc">
+
+                Get fertilizer recommendations for healthy crops.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <i class="fa-solid fa-bug"></i>
+
+            <h3 data-lang="pest">
+
+                Pest Report
+
+            </h3>
+
+            <p data-lang="pest_desc">
+
+                Report crop diseases and get farming guidance.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3 data-lang="market">
+
+                Market Prices
+
+            </h3>
+
+            <p data-lang="market_desc">
+
+                Check daily market prices of agricultural products.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <i class="fa-solid fa-wallet"></i>
+
+            <h3 data-lang="expenses">
+
+                Expense Tracker
+
+            </h3>
+
+            <p data-lang="expense_desc">
+
+                Track farming expenses and profits easily.
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about">
+
+
+    <h2 data-lang="why">
+
+        Why AgriMitra?
+
+    </h2>
+
+
+    <p data-lang="about_text">
+
+        AgriMitra is a smart agriculture platform designed
+        especially for farmers. It provides weather updates,
+        crop recommendations, fertilizer suggestions,
+        government schemes, market prices and farm management
+        tools in multiple Indian languages.
+
+    </p>
+
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+
+        © 2026 AgriMitra
+
+        <br>
+
+        <span data-lang="footer">
+
+            Smart Farming in Every Farmer's Language
+
+        </span>
+
+    </p>
+
+</footer>
+
+
+
+<!-- ================= LANGUAGE ================= -->
+
+<script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const select = document.getElementById("languages");
+
+    const saved = localStorage.getItem("languages") || "en";
+
+    select.value = saved;
+
+
+    select.addEventListener("change", function () {
+
+        localStorage.setItem("languages", this.value);
+
+        loadLanguages();
+
+    });
+
+});
+
+</script>
+
+
+
+<!-- ================= EXISTING SCRIPT ================= -->
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+
+
+<!-- ================= THREE.JS ================= -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+
+
+<!-- ================= 3D FARM ANIMATION ================= -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+
+    const canvas = document.getElementById("farm3D");
+
+
+    if (!canvas) {
+        return;
+    }
+
+
+    /* ================= SCENE ================= */
+
+    const scene = new THREE.Scene();
+
+
+    /* ================= CAMERA ================= */
+
+    const camera = new THREE.PerspectiveCamera(
+
+        60,
+
+        window.innerWidth / window.innerHeight,
+
+        0.1,
+
+        1000
+
+    );
+
+
+    camera.position.z = 8;
+
+
+    /* ================= RENDERER ================= */
+
+    const renderer = new THREE.WebGLRenderer({
+
+        canvas: canvas,
+
+        alpha: true,
+
+        antialias: true
+
+    });
+
+
+    renderer.setPixelRatio(
+
+        Math.min(window.devicePixelRatio, 2)
+
+    );
+
+
+    renderer.setSize(
+
+        canvas.clientWidth,
+
+        canvas.clientHeight,
+
+        false
+
+    );
+
+
+    /* ================= LIGHT ================= */
+
+    const ambientLight = new THREE.AmbientLight(
+
+        0xffffff,
+
+        1.5
+
+    );
+
+
+    scene.add(ambientLight);
+
+
+
+    /* ================= SUN ================= */
+
+    const sunGeometry = new THREE.SphereGeometry(
+
+        1.1,
+
+        32,
+
+        32
+
+    );
+
+
+    const sunMaterial = new THREE.MeshBasicMaterial({
+
+        color: 0xffd54f,
+
+        transparent: true,
+
+        opacity: 0.85
+
+    });
+
+
+    const sun = new THREE.Mesh(
+
+        sunGeometry,
+
+        sunMaterial
+
+    );
+
+
+    sun.position.set(
+
+        3.5,
+
+        2.5,
+
+        -2
+
+    );
+
+
+    scene.add(sun);
+
+
+
+    /* ================= SUN GLOW ================= */
+
+    const glowGeometry = new THREE.SphereGeometry(
+
+        1.7,
+
+        32,
+
+        32
+
+    );
+
+
+    const glowMaterial = new THREE.MeshBasicMaterial({
+
+        color: 0xffeb3b,
+
+        transparent: true,
+
+        opacity: 0.12
+
+    });
+
+
+    const glow = new THREE.Mesh(
+
+        glowGeometry,
+
+        glowMaterial
+
+    );
+
+
+    glow.position.copy(sun.position);
+
+
+    scene.add(glow);
+
+
+
+    /* ================= FLOATING LEAVES ================= */
+
+    const leafGroup = new THREE.Group();
+
+
+    const leafGeometry = new THREE.SphereGeometry(
+
+        0.08,
+
+        8,
+
+        8
+
+    );
+
+
+    const leafMaterial = new THREE.MeshStandardMaterial({
+
+        color: 0x43a047,
+
+        roughness: 0.8
+
+    });
+
+
+    for (let i = 0; i < 100; i++) {
+
+
+        const leaf = new THREE.Mesh(
+
+            leafGeometry,
+
+            leafMaterial
+
+        );
+
+
+        leaf.position.x =
+
+            (Math.random() - 0.5) * 15;
+
+
+        leaf.position.y =
+
+            (Math.random() - 0.5) * 7;
+
+
+        leaf.position.z =
+
+            (Math.random() - 0.5) * 8;
+
+
+        leaf.scale.set(
+
+            1,
+
+            Math.random() * 2 + 0.5,
+
+            1
+
+        );
+
+
+        leafGroup.add(leaf);
+
+    }
+
+
+    scene.add(leafGroup);
+
+
+
+    /* ================= 3D FARM GRID ================= */
+
+    const grid = new THREE.GridHelper(
+
+        20,
+
+        30,
+
+        0x4caf50,
+
+        0x81c784
+
+    );
+
+
+    grid.rotation.x = 0;
+
+    grid.position.y = -3;
+
+
+    grid.material.transparent = true;
+
+    grid.material.opacity = 0.15;
+
+
+    scene.add(grid);
+
+
+
+    /* ================= FLOATING FARM ORBS ================= */
+
+    const orbGroup = new THREE.Group();
+
+
+    const orbGeometry = new THREE.SphereGeometry(
+
+        0.12,
+
+        16,
+
+        16
+
+    );
+
+
+    const orbMaterial = new THREE.MeshBasicMaterial({
+
+        color: 0x81c784,
+
+        transparent: true,
+
+        opacity: 0.7
+
+    });
+
+
+    for (let i = 0; i < 30; i++) {
+
+
+        const orb = new THREE.Mesh(
+
+            orbGeometry,
+
+            orbMaterial
+
+        );
+
+
+        orb.position.x =
+
+            (Math.random() - 0.5) * 14;
+
+
+        orb.position.y =
+
+            (Math.random() - 0.5) * 7;
+
+
+        orb.position.z =
+
+            (Math.random() - 0.5) * 6;
+
+
+        orbGroup.add(orb);
+
+    }
+
+
+    scene.add(orbGroup);
+
+
+
+    /* ================= MOUSE MOVEMENT ================= */
+
+    let mouseX = 0;
+
+    let mouseY = 0;
+
+
+    document.addEventListener(
+
+        "mousemove",
+
+        function (event) {
+
+
+            mouseX =
+
+                (event.clientX /
+
+                    window.innerWidth) * 2 - 1;
+
+
+            mouseY =
+
+                (event.clientY /
+
+                    window.innerHeight) * 2 - 1;
+
+        }
+
+    );
+
+
+
+    /* ================= ANIMATION ================= */
+
+    const clock = new THREE.Clock();
+
+
+    function animate() {
+
+
+        requestAnimationFrame(animate);
+
+
+        const time = clock.getElapsedTime();
+
+
+        /* Floating leaves */
+
+        leafGroup.children.forEach(
+
+            (leaf, index) => {
+
+
+                leaf.position.y +=
+
+                    Math.sin(
+
+                        time * 0.5 + index
+
+                    ) * 0.0015;
+
+
+                leaf.rotation.z += 0.002;
+
+            }
+
+        );
+
+
+        /* Floating orbs */
+
+        orbGroup.children.forEach(
+
+            (orb, index) => {
+
+
+                orb.position.y +=
+
+                    Math.sin(
+
+                        time * 0.8 + index
+
+                    ) * 0.002;
+
+
+                orb.position.x +=
+
+                    Math.cos(
+
+                        time * 0.4 + index
+
+                    ) * 0.001;
+
+            }
+
+        );
+
+
+        /* Rotating farm grid */
+
+        grid.rotation.y =
+
+            Math.sin(time * 0.1) * 0.03;
+
+
+        /* Sun floating */
+
+        sun.position.y =
+
+            2.5 +
+
+            Math.sin(time * 0.5) * 0.15;
+
+
+        glow.position.copy(sun.position);
+
+
+        /* Mouse 3D movement */
+
+        camera.position.x +=
+
+            (mouseX * 0.5 -
+
+                camera.position.x) * 0.02;
+
+
+        camera.position.y +=
+
+            (-mouseY * 0.3 -
+
+                camera.position.y) * 0.02;
+
+
+        camera.lookAt(0, 0, 0);
+
+
+        /* Render */
+
+        renderer.render(
+
+            scene,
+
+            camera
+
+        );
+
+    }
+
+
+    animate();
+
+
+
+    /* ================= RESIZE ================= */
+
+    window.addEventListener(
+
+        "resize",
+
+        function () {
+
+
+            camera.aspect =
+
+                window.innerWidth /
+
+                window.innerHeight;
+
+
+            camera.updateProjectionMatrix();
+
+
+            renderer.setSize(
+
+                canvas.clientWidth,
+
+                canvas.clientHeight,
+
+                false
+
+            );
+
+        }
+
+    );
+
+
+});
+
+</script>
+
+
+</body>
+
+</html>

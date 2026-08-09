@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | AgriMitra</title>
+
+    <!-- Register CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/register.css') }}">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= LEFT SIDE ================= -->
+
+    <div class="left">
+
+        <img
+            src="{{ url_for('static', filename='images/register.png') }}"
+            alt="Farmer">
+
+    </div>
+
+
+    <!-- ================= RIGHT SIDE ================= -->
+
+    <div class="right">
+
+        <form
+            class="register-box"
+            action="/register"
+            method="POST">
+
+
+            <!-- Logo -->
+
+            <img
+                src="{{ url_for('static', filename='images/logo.png') }}"
+                class="logo"
+                alt="AgriMitra Logo">
+
+
+            <!-- Heading -->
+
+            <h2>Create Account</h2>
+
+            <p>Register to AgriMitra</p>
+
+
+            <!-- ================= NAME + MOBILE ================= -->
+
+            <div class="row">
+
+                <!-- Full Name -->
+
+                <div class="input-box">
+
+                    <i class="fa fa-user"></i>
+
+                    <input
+                        type="text"
+                        name="fullname"
+                        placeholder="Full Name"
+                        autocomplete="name"
+                        required>
+
+                </div>
+
+
+                <!-- Mobile -->
+
+                <div class="input-box">
+
+                    <i class="fa fa-phone"></i>
+
+                    <input
+                        type="tel"
+                        name="mobile"
+                        placeholder="Mobile Number"
+                        maxlength="10"
+                        autocomplete="tel"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= STATE ================= -->
+
+            <div class="input-box state-box">
+
+                <i class="fa fa-location-dot"></i>
+
+                <input
+                    type="text"
+                    id="state"
+                    name="state"
+                    placeholder="Search State"
+                    autocomplete="off"
+                    required>
+
+                <span class="state-search-icon">
+
+                    <i class="fa fa-search"></i>
+
+                </span>
+
+            </div>
+
+
+            <!-- ================= STATE SEARCH RESULTS ================= -->
+
+            <div
+                id="stateResults"
+                class="state-results">
+            </div>
+
+
+            <!-- ================= PASSWORD ================= -->
+
+            <div class="input-box">
+
+                <i class="fa fa-lock"></i>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Password"
+                    autocomplete="new-password"
+                    required>
+
+                <span class="togglePassword">
+
+                    <i class="fa fa-eye"></i>
+
+                </span>
+
+            </div>
+
+
+            <!-- ================= CONFIRM PASSWORD ================= -->
+
+            <div class="input-box">
+
+                <i class="fa fa-lock"></i>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    placeholder="Confirm Password"
+                    autocomplete="new-password"
+                    required>
+
+                <span class="toggleConfirm">
+
+                    <i class="fa fa-eye"></i>
+
+                </span>
+
+            </div>
+
+
+            <!-- ================= LANGUAGE ================= -->
+
+            <div class="input-box">
+
+                <i class="fa fa-language"></i>
+
+                <select
+                    name="language"
+                    required>
+
+                    <option value="">
+                        Preferred Language
+                    </option>
+
+                    <option value="English">
+                        English
+                    </option>
+
+                    <option value="Kannada">
+                        ಕನ್ನಡ
+                    </option>
+
+                    <option value="Hindi">
+                        हिन्दी
+                    </option>
+
+                    <option value="Telugu">
+                        తెలుగు
+                    </option>
+
+                    <option value="Tamil">
+                        தமிழ்
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- ================= REGISTER BUTTON ================= -->
+
+            <button type="submit">
+
+                Register
+
+            </button>
+
+
+            <!-- ================= LOGIN ================= -->
+
+            <p class="login-link">
+
+                Already have an account?
+
+                <a href="/login">
+                    Login
+                </a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- Register JavaScript -->
+
+<script src="{{ url_for('static', filename='js/register.js') }}"></script>
+
+</body>
+
+</html>

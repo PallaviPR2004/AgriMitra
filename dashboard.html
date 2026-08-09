@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | AgriMitra</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/dashboard.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Welcome Toast -->
+
+    <div id="welcomeToast" class="welcome-toast" data-lang="welcome_toast">
+        🌾 Welcome to AgriMitra! Have a productive farming day.
+    </div>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+
+            <img src="{{ url_for('static', filename='images/logo.png') }}"
+                alt="AgriMitra Logo">
+
+            <h2 data-lang="app_name">AgriMitra</h2>
+
+        </div>
+
+        <!-- Professional Profile Menu -->
+
+        <div class="profile" id="profileMenu">
+
+            <div class="profile-icon">
+
+                <i class="fa-solid fa-user-circle"></i>
+
+            </div>
+
+            <div class="profile-dropdown" id="profileDropdown">
+
+                <div class="profile-header">
+
+                    <img src="{{ url_for('static', filename='images/farmer.png') }}"
+                        alt="Farmer">
+
+                    <div>
+
+                        <h4 id="userName">Farmer Name</h4>
+
+                        <p id="userPhone">+91 9876543210</p>
+
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <a href="/profile">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <span>My Profile</span>
+
+                </a>
+
+                <a href="/settings">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Settings</span>
+
+                </a>
+
+                <a href="/logout" class="logout-btn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Sign Out</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Welcome -->
+
+    <section class="welcome">
+
+        <h1 data-lang="welcome">
+            Welcome Farmer 👨‍🌾
+        </h1>
+
+        <p data-lang="smart">
+            Smart Farming in Every Farmer's Language
+        </p>
+
+    </section>
+
+    <!-- Dashboard -->
+
+    <section class="dashboard">
+
+        <a href="/weather" class="card">
+
+            <i class="fa-solid fa-cloud-sun"></i>
+
+            <h3 data-lang="weather">Weather</h3>
+
+            <p data-lang="forecast">Today's Forecast</p>
+
+        </a>
+
+        <a href="/crop" class="card">
+
+            <i class="fa-solid fa-seedling"></i>
+
+            <h3 data-lang="crop">Crop Planner</h3>
+
+            <p data-lang="best_crop">Best Crops</p>
+
+        </a>
+
+        <a href="/fertilizer" class="card">
+
+            <i class="fa-solid fa-flask"></i>
+
+            <h3 data-lang="fertilizer">Fertilizer</h3>
+
+            <p data-lang="recommendation">Recommendations</p>
+
+        </a>
+
+        <a href="/pest-report" class="card">
+
+            <i class="fa-solid fa-bug"></i>
+
+            <h3 data-lang="pest">Pest Report</h3>
+
+            <p data-lang="upload">Upload Crop Image</p>
+
+        </a>
+
+        <a href="/expenses" class="card">
+
+            <i class="fa-solid fa-wallet"></i>
+
+            <h3 data-lang="expenses">Expenses</h3>
+
+            <p data-lang="farm_expenses">Farm Expenses</p>
+
+        </a>
+
+        <a href="/market" class="card">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3 data-lang="market">Market Prices</h3>
+
+            <p data-lang="today_price">Today's Prices</p>
+
+        </a>
+
+        <a href="/schemes" class="card">
+
+            <i class="fa-solid fa-building-columns"></i>
+
+            <h3 data-lang="schemes">Schemes</h3>
+
+            <p data-lang="govt">Government Schemes</p>
+
+        </a>
+
+        <a href="/profile" class="card">
+
+            <i class="fa-solid fa-user"></i>
+
+            <h3 data-lang="profile">Profile</h3>
+
+            <p data-lang="account">Your Account</p>
+
+        </a>
+
+    </section>
+
+    <!-- Bottom Navigation -->
+
+    <nav class="bottom-nav">
+
+        <a href="/dashboard">
+
+            <i class="fa-solid fa-house"></i>
+
+            <span data-lang="home">Home</span>
+
+        </a>
+
+        <a href="/weather">
+
+            <i class="fa-solid fa-cloud"></i>
+
+            <span data-lang="weather">Weather</span>
+
+        </a>
+
+        <a href="/market">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <span data-lang="market">Market</span>
+
+        </a>
+
+        <a href="/profile">
+
+            <i class="fa-solid fa-user"></i>
+
+            <span data-lang="profile">Profile</span>
+
+        </a>
+
+    </nav>
+
+    <!-- Language Script -->
+
+    <script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+
+    <!-- Dashboard Script -->
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+
+</body>
+
+</html>

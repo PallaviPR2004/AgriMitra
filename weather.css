@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#d4fc79,#96e6a1);
+    min-height:100vh;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    background:#2e7d32;
+    color:#fff;
+    padding:18px 25px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.back{
+    color:#fff;
+    text-decoration:none;
+    font-size:22px;
+}
+
+/* Weather Card */
+
+.weather-card{
+    width:90%;
+    max-width:450px;
+    margin:40px auto;
+    background:#fff;
+    border-radius:25px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.weather-icon{
+    font-size:90px;
+    color:#f9a825;
+    margin-bottom:20px;
+}
+
+.weather-card h1{
+    font-size:60px;
+    color:#2e7d32;
+}
+
+.weather-card h3{
+    margin:10px 0;
+    color:#555;
+}
+
+.weather-card p{
+    color:#777;
+}
+
+/* Details */
+
+.details{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.box{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.box:hover{
+    transform:translateY(-6px);
+}
+
+.box i{
+    font-size:38px;
+    color:#43a047;
+    margin-bottom:10px;
+}
+
+.box h4{
+    margin-bottom:8px;
+    color:#2e7d32;
+}
+
+/* Tip */
+
+.tip{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+    background:#fff;
+    border-left:8px solid #43a047;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.tip h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.tip p{
+    line-height:1.8;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.details{
+    grid-template-columns:1fr;
+}
+
+.weather-card h1{
+    font-size:48px;
+}
+
+.weather-icon{
+    font-size:70px;
+}
+
+header h2{
+    font-size:20px;
+}
+
+}

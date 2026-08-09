@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | AgriMitra</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <div class="login-container">
+
+        <form class="login-box">
+
+            <img src="{{ url_for('static', filename='images/logo.png') }}" class="logo">
+
+            <h2>Welcome Back</h2>
+
+            <p>Login to AgriMitra</p>
+
+            <!-- Mobile Number -->
+            <div class="input-box">
+
+                <i class="fa fa-phone"></i>
+
+                <input
+                    type="text"
+                    name="mobile"
+                    placeholder="Mobile Number"
+                    required>
+
+            </div>
+
+            <!-- Password -->
+            <div class="input-box">
+
+                <i class="fa fa-lock"></i>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Password"
+                    required>
+
+                <span id="togglePassword">
+                    <i class="fa fa-eye"></i>
+                </span>
+
+            </div>
+
+            <div class="options">
+
+                <label>
+                    <input type="checkbox">
+                    Remember Me
+                </label>
+
+                <a href="/forgot-password">Forgot Password?</a>
+
+            </div>
+
+            <button type="submit">
+                Login
+            </button>
+
+            <p class="register">
+
+                Don't have an account?
+
+                <a href="/register">
+                    Register
+                </a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/login.js') }}"></script>
+
+</body>
+</html>

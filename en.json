@@ -1,0 +1,143 @@
+{
+    "app_name": "AgriMitra",
+
+    "title": "Settings",
+    "select_languages": "🌍 Select Language",
+    "language": "Language",
+    "save": "Save",
+
+    "dashboard": "Dashboard",
+    "weather": "Weather",
+    "crop": "Crop Planner",
+    "fertilizer": "Fertilizer",
+    "market": "Market Prices",
+    "profile": "Profile",
+    "settings": "Settings",
+    "expenses": "Expenses",
+    "voice": "Voice Assistant",
+    "logout": "Logout",
+
+    "welcome": "Welcome Farmer 👨‍🌾",
+    "smart": "Smart Farming in Every Farmer's Language",
+
+    "welcome_toast": "🌾 Welcome to AgriMitra! Have a productive farming day.",
+
+    "forecast": "Today's Forecast",
+    "best_crop": "Best Crops",
+    "recommendation": "Recommendations",
+    "pest": "Pest Report",
+    "upload": "Upload Crop Image",
+    "farm_expenses": "Farm Expenses",
+    "today_price": "Today's Prices",
+    "schemes": "Schemes",
+    "govt": "Government Schemes",
+    "account": "Your Account",
+    "home": "Home",
+     
+    "weather_forecast": "Weather Forecast",
+    "partly_cloudy": "Partly Cloudy",
+    "location": "Bengaluru, Karnataka",
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "rain": "Rain",
+    "uv_index": "UV Index",
+    "farming_tip": "🌾 Farming Tip",
+    "weather_tip": "Water crops early in the morning to reduce evaporation and improve soil moisture.",
+     
+    "find_crop": "Find the Best Crop",
+"state": "State",
+"district": "District",
+"district_placeholder": "Enter District",
+"soil_type": "Soil Type",
+"season": "Season",
+"farm_area": "Farm Area (Acres)",
+"area_placeholder": "Example : 2",
+"get_recommendation": "Get Recommendation",
+"recommendation_title": "🌾 Recommendation",
+"expected_yield": "Expected Yield:",
+"water_requirement": "Water Requirement:",
+"recommended_fertilizer": "Recommended Fertilizer:",
+"expected_profit": "Expected Profit:",
+
+"fertilizer_recommendation": "Fertilizer Recommendation",
+"enter_farm_details": "Enter Farm Details",
+"crop_name": "Crop",
+"crop_stage": "Crop Stage",
+"recommended_fertilizer_title": "Recommended Fertilizer",
+"quantity": "Quantity:",
+"application": "Application:",
+"best_time": "Best Time:",
+
+"market_prices":"Today's Market Prices",
+"search_crop":"Search Crop...",
+"price":"Price",
+"quintal":"Quintal",
+
+"pest_detection":"Pest Detection",
+"upload_crop_image":"Upload Crop Image",
+"choose_image":"Choose Image",
+"detect_disease":"Detect Disease",
+"detection_result":"Detection Result",
+"no_detection":"No Detection Yet",
+"confidence":"Confidence:",
+"treatment":"Treatment:",
+"prevention":"Prevention:",
+
+"expense_tracker":"Farm Expense Tracker",
+"add_expense":"Add Expense",
+"expense_category":"Expense Category",
+"amount":"Amount (₹)",
+"enter_amount":"Enter Amount",
+"date":"Date",
+"add_expense_btn":"Add Expense",
+"today_expenses":"Today's Expenses",
+"no_expense":"No expenses added.",
+"total":"Total",
+
+"my_profile":"My Profile",
+"edit_profile":"Edit Profile",
+
+"government_schemes":"Government Schemes",
+"benefit":"Benefit:",
+"eligibility":"Eligibility:",
+"view_details":"View Details",
+
+"pmkisan_benefit":"₹6,000 per year financial support.",
+"pmkisan_eligibility":"Small and marginal farmers.",
+
+"pmfby_benefit":"Crop insurance against natural disasters.",
+"pmfby_eligibility":"All registered farmers.",
+
+"pmksy_benefit":"Irrigation support and water conservation.",
+"pmksy_eligibility":"Farmers with agricultural land.",
+
+"soil_benefit":"Free soil testing and fertilizer guidance.",
+"soil_eligibility":"All farmers.",
+
+"kcc_benefit":"Easy agricultural loans.",
+"kcc_eligibility":"Farmers and dairy farmers.",
+
+
+"hero_title":"Smart Farming Starts Here",
+"hero_text":"Empowering farmers with weather updates, crop planning, pest detection, fertilizer guidance and market prices in their own languages.",
+
+"get_started":"Get Started",
+"learn_more":"Learn More",
+
+"our_services":"Our Services",
+
+"weather_desc":"Live weather forecast for better farming decisions.",
+"crop_desc":"Choose the right crop based on season and soil.",
+"fertilizer_desc":"Get fertilizer recommendations for healthy crops.",
+"pest_desc":"Report crop diseases and get farming guidance.",
+"market_desc":"Check daily market prices of agricultural products.",
+"expense_desc":"Track farming expenses and profits easily.",
+
+"why_agrimitra":"Why AgriMitra?",
+
+"about_text":"AgriMitra is a smart agriculture platform designed especially for farmers. It provides weather updates, crop recommendations, fertilizer suggestions, government schemes, market prices and farm management tools in multiple Indian languages.",
+
+"footer_text":"Smart Farming in Every Farmer's Language"
+
+ 
+}

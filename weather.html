@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather | AgriMitra</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/weather.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <a href="/dashboard" class="back">
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+
+    <h2 data-lang="weather_forecast">Weather Forecast</h2>
+
+</header>
+
+<section class="weather-card">
+
+    <i class="fa-solid fa-cloud-sun weather-icon"></i>
+
+    <h1 id="temp">29°C</h1>
+
+    <h3 id="condition" data-lang="partly_cloudy">
+        Partly Cloudy
+    </h3>
+
+    <p data-lang="location">
+        Bengaluru, Karnataka
+    </p>
+
+</section>
+
+<section class="details">
+
+    <div class="box">
+
+        <i class="fa-solid fa-droplet"></i>
+
+        <h4 data-lang="humidity">
+            Humidity
+        </h4>
+
+        <p id="humidity">78%</p>
+
+    </div>
+
+    <div class="box">
+
+        <i class="fa-solid fa-wind"></i>
+
+        <h4 data-lang="wind">
+            Wind
+        </h4>
+
+        <p id="wind">12 km/h</p>
+
+    </div>
+
+    <div class="box">
+
+        <i class="fa-solid fa-cloud-rain"></i>
+
+        <h4 data-lang="rain">
+            Rain
+        </h4>
+
+        <p>20%</p>
+
+    </div>
+
+    <div class="box">
+
+        <i class="fa-solid fa-sun"></i>
+
+        <h4 data-lang="uv_index">
+            UV Index
+        </h4>
+
+        <p>5</p>
+
+    </div>
+
+</section>
+
+<section class="tip">
+
+    <h3 data-lang="farming_tip">
+        🌾 Farming Tip
+    </h3>
+
+    <p data-lang="weather_tip">
+
+        Water crops early in the morning to reduce evaporation
+        and improve soil moisture.
+
+    </p>
+
+</section>
+
+<!-- Language Script -->
+<script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+
+<!-- Weather Script -->
+<script src="{{ url_for('static', filename='js/weather.js') }}"></script>
+
+</body>
+
+</html>

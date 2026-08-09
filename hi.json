@@ -1,0 +1,141 @@
+{
+    "app_name": "AgriMitra",
+
+    "title": "सेटिंग्स",
+    "select_languages": "🌍 भाषा चुनें",
+    "language": "भाषा",
+    "save": "सहेजें",
+
+    "dashboard": "डैशबोर्ड",
+    "weather": "मौसम",
+    "crop": "फसल योजना",
+    "fertilizer": "उर्वरक",
+    "market": "बाजार मूल्य",
+    "profile": "प्रोफ़ाइल",
+    "settings": "सेटिंग्स",
+    "expenses": "खर्च",
+    "voice": "वॉइस सहायक",
+    "logout": "लॉग आउट",
+
+    "welcome": "स्वागत है किसान 👨‍🌾",
+    "smart": "हर किसान की भाषा में स्मार्ट खेती",
+
+    "welcome_toast": "🌾 AgriMitra में आपका स्वागत है! आपका खेती का दिन सफल हो।",
+
+    "forecast": "आज का पूर्वानुमान",
+    "best_crop": "सर्वश्रेष्ठ फसलें",
+    "recommendation": "सिफारिशें",
+    "pest": "कीट रिपोर्ट",
+    "upload": "फसल की तस्वीर अपलोड करें",
+    "farm_expenses": "खेती के खर्च",
+    "today_price": "आज के भाव",
+    "schemes": "योजनाएँ",
+    "govt": "सरकारी योजनाएँ",
+    "account": "आपका खाता",
+    "home": "होम",
+
+    "weather_forecast": "मौसम पूर्वानुमान",
+    "partly_cloudy": "आंशिक बादल",
+    "location": "बेंगलुरु, कर्नाटक",
+    "humidity": "आर्द्रता",
+    "wind": "हवा",
+    "rain": "बारिश",
+    "uv_index": "यूवी सूचकांक",
+    "farming_tip": "🌾 खेती की सलाह",
+    "weather_tip": "वाष्पीकरण कम करने और मिट्टी की नमी बनाए रखने के लिए सुबह जल्दी सिंचाई करें।",
+
+  "find_crop": "सर्वश्रेष्ठ फसल खोजें",
+  "state": "राज्य",
+  "district": "जिला",
+  "district_placeholder": "जिला दर्ज करें",
+  "soil_type": "मिट्टी का प्रकार",
+  "season": "मौसम",
+  "farm_area": "खेत का क्षेत्रफल (एकड़)",
+  "area_placeholder": "उदाहरण : 2",
+  "get_recommendation": "सिफारिश प्राप्त करें",
+  "recommendation_title": "🌾 फसल सिफारिश",
+  "expected_yield": "अनुमानित उत्पादन:",
+  "water_requirement": "पानी की आवश्यकता:",
+  "recommended_fertilizer": "अनुशंसित उर्वरक:",
+  "expected_profit": "अनुमानित लाभ:",
+
+  "fertilizer_recommendation": "उर्वरक सिफारिश",
+"enter_farm_details": "खेत का विवरण दर्ज करें",
+"crop_name": "फसल",
+"crop_stage": "फसल की अवस्था",
+"recommended_fertilizer_title": "अनुशंसित उर्वरक",
+"quantity": "मात्रा:",
+"application": "उपयोग विधि:",
+"best_time": "सर्वोत्तम समय:",
+
+"market_prices":"आज के बाजार भाव",
+"search_crop":"फसल खोजें...",
+"price":"भाव",
+"quintal":"क्विंटल",
+
+"pest_detection":"कीट पहचान",
+"upload_crop_image":"फसल की तस्वीर अपलोड करें",
+"choose_image":"चित्र चुनें",
+"detect_disease":"रोग पहचानें",
+"detection_result":"पहचान परिणाम",
+"no_detection":"अभी तक कोई पहचान नहीं",
+"confidence":"विश्वास स्तर:",
+"treatment":"उपचार:",
+"prevention":"रोकथाम:",
+
+"expense_tracker":"खेत खर्च ट्रैकर",
+"add_expense":"खर्च जोड़ें",
+"expense_category":"खर्च श्रेणी",
+"amount":"राशि (₹)",
+"enter_amount":"राशि दर्ज करें",
+"date":"तिथि",
+"add_expense_btn":"खर्च जोड़ें",
+"today_expenses":"आज के खर्च",
+"no_expense":"कोई खर्च नहीं जोड़ा गया।",
+"total":"कुल",
+
+"my_profile":"मेरी प्रोफ़ाइल",
+"edit_profile":"प्रोफ़ाइल संपादित करें",
+
+"government_schemes":"सरकारी योजनाएँ",
+"benefit":"लाभ:",
+"eligibility":"पात्रता:",
+"view_details":"विवरण देखें",
+
+"pmkisan_benefit":"₹6,000 प्रति वर्ष वित्तीय सहायता।",
+"pmkisan_eligibility":"छोटे एवं सीमांत किसान।",
+
+"pmfby_benefit":"प्राकृतिक आपदाओं के विरुद्ध फसल बीमा।",
+"pmfby_eligibility":"सभी पंजीकृत किसान।",
+
+"pmksy_benefit":"सिंचाई सहायता एवं जल संरक्षण।",
+"pmksy_eligibility":"कृषि भूमि वाले किसान।",
+
+"soil_benefit":"मुफ्त मिट्टी परीक्षण एवं उर्वरक सलाह।",
+"soil_eligibility":"सभी किसान।",
+
+"kcc_benefit":"आसान कृषि ऋण।",
+"kcc_eligibility":"किसान एवं डेयरी किसान।",
+
+"hero_title":"स्मार्ट खेती यहीं से शुरू होती है",
+"hero_text":"मौसम की जानकारी, फसल योजना, कीट पहचान, उर्वरक मार्गदर्शन और बाजार भाव किसानों तक उनकी अपनी भाषा में पहुँचाना।",
+
+"get_started":"शुरू करें",
+"learn_more":"और जानें",
+
+"our_services":"हमारी सेवाएँ",
+
+"weather_desc":"बेहतर खेती के लिए लाइव मौसम पूर्वानुमान।",
+"crop_desc":"मौसम और मिट्टी के अनुसार सही फसल चुनें।",
+"fertilizer_desc":"स्वस्थ फसलों के लिए उर्वरक की सिफारिश प्राप्त करें।",
+"pest_desc":"फसल रोगों की रिपोर्ट करें और खेती की सलाह प्राप्त करें।",
+"market_desc":"कृषि उत्पादों के दैनिक बाजार भाव देखें।",
+"expense_desc":"खेती के खर्च और लाभ को आसानी से ट्रैक करें।",
+
+"why_agrimitra":"AgriMitra क्यों?",
+
+"about_text":"AgriMitra किसानों के लिए बनाया गया एक स्मार्ट कृषि प्लेटफ़ॉर्म है। यह मौसम की जानकारी, फसल सुझाव, उर्वरक सलाह, सरकारी योजनाएँ, बाजार भाव और कृषि प्रबंधन उपकरण कई भारतीय भाषाओं में प्रदान करता है।",
+
+"footer_text":"हर किसान की भाषा में स्मार्ट खेती"
+
+}

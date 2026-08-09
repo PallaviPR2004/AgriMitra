@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense Tracker | AgriMitra</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/expenses.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <a href="/dashboard" class="back">
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+
+    <h2 data-lang="expense_tracker">
+        Farm Expense Tracker
+    </h2>
+
+</header>
+
+<div class="container">
+
+    <!-- Add Expense Card -->
+    <div class="card">
+
+        <h2 data-lang="add_expense">
+            Add Expense
+        </h2>
+
+        <form id="expenseForm">
+
+            <div class="input-group">
+
+                <label data-lang="expense_category">
+                    Expense Category
+                </label>
+
+                <select id="category" required>
+
+                    <option>Seeds</option>
+                    <option>Fertilizer</option>
+                    <option>Pesticides</option>
+                    <option>Labour</option>
+                    <option>Fuel</option>
+                    <option>Equipment</option>
+                    <option>Transport</option>
+                    <option>Other</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-group">
+
+                <label data-lang="amount">
+                    Amount (₹)
+                </label>
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter Amount"
+                    data-lang-placeholder="enter_amount"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label data-lang="date">
+                    Date
+                </label>
+
+                <input
+                    type="date"
+                    id="date"
+                    required>
+
+            </div>
+            <button type="button" onclick="addExpense()" data-lang="add_expense_btn">
+    Add Expense
+</button>
+
+
+        </form>
+
+    </div>
+
+    <!-- Expense List Card -->
+    <div class="card">
+
+        <h2 data-lang="today_expenses">
+            Today's Expenses
+        </h2>
+
+        <ul id="expenseList">
+
+            <li data-lang="no_expense">
+                No expenses added.
+            </li>
+
+        </ul>
+
+        <hr>
+
+        <h3>
+            <span data-lang="total">Total</span>
+            : ₹ <span id="total">0</span>
+        </h3>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+<script src="{{ url_for('static', filename='js/expenses.js') }}"></script>
+
+</body>
+
+</html>

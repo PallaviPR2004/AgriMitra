@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fertilizer Recommendation | AgriMitra</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/fertilizer.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <a href="/dashboard" class="back">
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+
+    <h2 data-lang="fertilizer_recommendation">
+        Fertilizer Recommendation
+    </h2>
+
+</header>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2 data-lang="enter_farm_details">
+            Enter Farm Details
+        </h2>
+
+        <div class="input-group">
+
+            <label data-lang="crop_name">
+                Crop
+            </label>
+
+            <select id="crop">
+
+                <option>Paddy</option>
+                <option>Wheat</option>
+                <option>Maize</option>
+                <option>Cotton</option>
+                <option>Sugarcane</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label data-lang="soil_type">
+                Soil Type
+            </label>
+
+            <select id="soil">
+
+                <option>Black Soil</option>
+                <option>Red Soil</option>
+                <option>Clay Soil</option>
+                <option>Loamy Soil</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label data-lang="crop_stage">
+                Crop Stage
+            </label>
+
+            <select id="stage">
+
+                <option>Seedling</option>
+                <option>Vegetative</option>
+                <option>Flowering</option>
+                <option>Harvest</option>
+
+            </select>
+
+        </div>
+
+        <button onclick="recommendFertilizer()" data-lang="get_recommendation">
+            Get Recommendation
+        </button>
+
+    </div>
+
+    <div class="result-card">
+
+        <h2 data-lang="recommended_fertilizer_title">
+            Recommended Fertilizer
+        </h2>
+
+        <h3 id="fertName">-</h3>
+
+        <p>
+            <strong data-lang="quantity">Quantity:</strong>
+            <span id="quantity">-</span>
+        </p>
+
+        <p>
+            <strong data-lang="application">Application:</strong>
+            <span id="method">-</span>
+        </p>
+
+        <p>
+            <strong data-lang="best_time">Best Time:</strong>
+            <span id="time">-</span>
+        </p>
+
+    </div>
+
+</div>
+
+<!-- Load language translations first -->
+<script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+
+<!-- Then page logic -->
+<script src="{{ url_for('static', filename='js/fertilizer.js') }}"></script>
+
+</body>
+
+</html>

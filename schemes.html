@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Government Schemes | AgriMitra</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/schemes.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<a href="/dashboard" class="back">
+<i class="fa-solid fa-arrow-left"></i>
+</a>
+
+<h2 data-lang="government_schemes">
+Government Schemes
+</h2>
+
+</header>
+
+<div class="container">
+
+<div class="scheme-card">
+
+<h3>🌾 PM-KISAN</h3>
+
+<p>
+
+<strong data-lang="benefit">Benefit:</strong>
+
+<span data-lang="pmkisan_benefit">
+₹6,000 per year financial support.
+</span>
+
+</p>
+
+<p>
+
+<strong data-lang="eligibility">Eligibility:</strong>
+
+<span data-lang="pmkisan_eligibility">
+Small and marginal farmers.
+</span>
+
+</p>
+
+<button onclick="showScheme('PM-KISAN')" data-lang="view_details">
+View Details
+</button>
+
+</div>
+
+<div class="scheme-card">
+
+<h3>🚜 PM Fasal Bima Yojana</h3>
+
+<p>
+
+<strong data-lang="benefit">Benefit:</strong>
+
+<span data-lang="pmfby_benefit">
+Crop insurance against natural disasters.
+</span>
+
+</p>
+
+<p>
+
+<strong data-lang="eligibility">Eligibility:</strong>
+
+<span data-lang="pmfby_eligibility">
+All registered farmers.
+</span>
+
+</p>
+
+<button onclick="showScheme('PMFBY')" data-lang="view_details">
+View Details
+</button>
+
+</div>
+
+<div class="scheme-card">
+
+<h3>💧 PM Krishi Sinchai Yojana</h3>
+
+<p>
+
+<strong data-lang="benefit">Benefit:</strong>
+
+<span data-lang="pmksy_benefit">
+Irrigation support and water conservation.
+</span>
+
+</p>
+
+<p>
+
+<strong data-lang="eligibility">Eligibility:</strong>
+
+<span data-lang="pmksy_eligibility">
+Farmers with agricultural land.
+</span>
+
+</p>
+
+<button onclick="showScheme('PMKSY')" data-lang="view_details">
+View Details
+</button>
+
+</div>
+
+<div class="scheme-card">
+
+<h3>🌱 Soil Health Card</h3>
+
+<p>
+
+<strong data-lang="benefit">Benefit:</strong>
+
+<span data-lang="soil_benefit">
+Free soil testing and fertilizer guidance.
+</span>
+
+</p>
+
+<p>
+
+<strong data-lang="eligibility">Eligibility:</strong>
+
+<span data-lang="soil_eligibility">
+All farmers.
+</span>
+
+</p>
+
+<button onclick="showScheme('Soil Health Card')" data-lang="view_details">
+View Details
+</button>
+
+</div>
+
+<div class="scheme-card">
+
+<h3>🏦 Kisan Credit Card</h3>
+
+<p>
+
+<strong data-lang="benefit">Benefit:</strong>
+
+<span data-lang="kcc_benefit">
+Easy agricultural loans.
+</span>
+
+</p>
+
+<p>
+
+<strong data-lang="eligibility">Eligibility:</strong>
+
+<span data-lang="kcc_eligibility">
+Farmers and dairy farmers.
+</span>
+
+</p>
+
+<button onclick="showScheme('KCC')" data-lang="view_details">
+View Details
+</button>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/languages.js') }}"></script>
+
+<script src="{{ url_for('static', filename='js/schemes.js') }}"></script>
+
+</body>
+
+</html>
